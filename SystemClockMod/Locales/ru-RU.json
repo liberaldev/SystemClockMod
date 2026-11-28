@@ -1,3 +1,12 @@
 ﻿{
+  "Options.SECTION[SystemClockMod.SystemClockMod.Mod]": "Системные часы",
+  "Options.OPTION[SystemClockMod.SystemClockMod.Mod.Setting.ClockSizeSetting]": "Размер часов",
+  "Options.SystemClockMod.SystemClockMod.Mod.CLOCKSIZE[Small]": "Маленькие",
+  "Options.SystemClockMod.SystemClockMod.Mod.CLOCKSIZE[Medium]": "Средние",
+  "Options.SystemClockMod.SystemClockMod.Mod.CLOCKSIZE[Large]": "Большие",
+  "Options.OPTION[SystemClockMod.SystemClockMod.Mod.Setting.DisplaySeconds]": "Показывать секунды",
+  "Options.OPTION_DESCRIPTION[SystemClockMod.SystemClockMod.Mod.Setting.DisplaySeconds]": "При включении время отображается с точностью до секунд.",
+  "SystemClockMod.AnteMeridiem": "AM",
+  "SystemClockMod.PostMeridiem": "PM",
   "SystemClockMod.Languege.DisplayName": "Русский"
 }
